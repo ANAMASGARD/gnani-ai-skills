@@ -2,6 +2,8 @@
 
 Fourteen independently maintained skills for coding assistants working with Gnani AI. Each skill gives the request a developer needs to get right, explains where the contract changes by model or transport, and links to the official endpoint and tested examples. Install a single skill or the whole pack.
 
+Browse [all 14 skills on skills.sh](https://www.skills.sh/anamasgard/gnani-ai-skills) or use the GitHub install command below.
+
 ## Pick the right surface
 
 | If you want to… | Start here |

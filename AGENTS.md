@@ -21,6 +21,6 @@ This is an independently maintained collection of instructions for coding assist
 - [x] Live-tested Prisma v2.5/v3.0 on REST, WebSocket and batch, Timbre v2.5/v3.0 on REST, SSE and WebSocket, and a runtime MCP public-sample transcription. Verified the released package's eight tools.
 - [x] Added credential-free CI, an explicitly triggered live job, a source-drift check, and tested the validation commands locally. Prepared distribution instructions.
 - [ ] Successful live Evon calls need an entitled credential. Live voice cloning needs a consented reference. Hosted API reads need separately authorized Platform access. Public widget rendering needs a real deployment snippet.
-- [ ] Hosted CI run and installation of this revision from GitHub await authorized publication. The public skills.sh path was unlisted at verification time.
+- [x] Published the 14 skills on GitHub. Hosted validation passed, an anonymous public install matched the released files, and the [skills.sh directory](https://www.skills.sh/anamasgard/gnani-ai-skills) listed all fourteen. See [distribution verification](SKILLS_TEST_REPORT.md#distribution).
 
 The Python speech SDK was checked at 0.12.0, runtime MCP at 0.2.2, LiveKit Gnani at 1.9.2 and Pipecat Gnani at 0.6.1. Consult the linked evidence when these versions change. Preserve the boundary between tests that construct requests and tests that exercise real services.

@@ -79,3 +79,9 @@ Hosted examples produced the documented verbs, scoped headers, nested parameters
 ## Distribution
 
 Before publication, a read-only `skills add ANAMASGARD/gnani-ai-skills --list` check with telemetry disabled returned `SKILLS_NO_VALID_SKILLS` for the original public revision `70d52e3`, which contained only internal drafts. The repository's [public skills.sh path](https://www.skills.sh/ANAMASGARD/gnani-ai-skills) returned HTTP 404 at that time.
+
+On **11 December 2026**, all 14 skills were [pushed to the public default branch](https://github.com/ANAMASGARD/gnani-ai-skills/commit/dee5dc3f07c7ccd1f7f7f5b4b6d566aa561e318e). The [GitHub Actions validation job passed](https://github.com/ANAMASGARD/gnani-ai-skills/actions/runs/48643935985). The optional live job was skipped on push as configured.
+
+- In a fresh project and an isolated home without GitHub credentials, ran `npx skills add ANAMASGARD/gnani-ai-skills` with Skills CLI 1.10.1. Selected all 14 skills at project scope. The lockfile recorded the public GitHub source and the published commit for each skill. All 24 installed skill and reference files matched the commit byte for byte, and the Codex project inventory listed all 14.
+- Anonymous telemetry was enabled for that single public installation. The CLI's install event named the repository and all 14 skills, and the skills.sh endpoint returned HTTP 200.
+- The [public directory listing](https://www.skills.sh/anamasgard/gnani-ai-skills) returned HTTP 200 and linked all 14 skill names. Each linked page returned HTTP 200 and displayed the heading from its published `SKILL.md`.
