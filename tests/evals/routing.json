@@ -1,0 +1,63 @@
+{
+  "speech-to-text": [
+    "Write a Node function to turn an eight-second Hindi WAV into text through Gnani Prisma.",
+    "I have thirty hours of recorded support calls. How can our nightly Python job transcribe them with Prisma and get each result?"
+  ],
+  "text-to-speech": [
+    "Write code to stream Gnani Timbre's Hindi greeting to our audio player.",
+    "I need a WAV file from a sentence with a built-in Gnani voice. Show me the server request."
+  ],
+  "chat": [
+    "Write a Python chatbot using Evon with streamed parallel tool calls.",
+    "Classify an incoming ticket with Gnani's text model and return an object constrained by a JSON schema."
+  ],
+  "voice-cloning": [
+    "Show me how to create a reusable Vachana speaker embedding from a consenting narrator's recording.",
+    "My voice actor has approved the reference WAV. Show the Gnani request to speak new text in that voice."
+  ],
+  "voice-agents": [
+    "Build a realtime LiveKit assistant that listens with Prisma, speaks with Timbre and handles interruptions.",
+    "How should I wire Gnani into Pipecat so the caller can barge in without hearing stale audio?"
+  ],
+  "gnani-mcp": [
+    "Use the Gnani MCP tools to transcribe this attached Hindi clip for me now. I don't need an application.",
+    "How do I configure my editor to run Gnani's local speech tools, and discover which operations it actually has?"
+  ],
+  "agent-builder": [
+    "Walk me through making and testing a support voice agent in the Gnani hosted console without placing a phone call.",
+    "In Gnani Agent Builder, how do I configure voicemail and test my prompt in development?"
+  ],
+  "agent-builder-api": [
+    "I need to list our hosted Gnani agent configurations over REST from our backend.",
+    "Build the development tenant API request to validate a hosted Gnani agent's Jinja prompt."
+  ],
+  "agent-integrations": [
+    "Connect a Gnani hosted agent to Zoho CRM and map the caller's ticket variables.",
+    "When should my Gnani agent use a knowledge base, an FAQ or an HTTP action?"
+  ],
+  "conversation-analytics": [
+    "Retrieve transcripts and business outcomes for our Gnani hosted agent's synthetic test calls.",
+    "I need per-call dispositions versus aggregate pickup rates in Gnani Agent Builder. Which views and APIs provide those?"
+  ],
+  "chat-widget": [
+    "Embed our hosted Gnani agent into a Next.js website without exposing the tenant key.",
+    "My Gnani widget works on localhost but fails on our staging origin. Which widget configuration should I inspect?"
+  ],
+  "gnani-python-sdk": [
+    "Which package provides the official Gnani Python clients, and which ones need async cleanup?",
+    "We're migrating from raw requests to gnani-vachana. How do the SDK's speech, batch and chat clients differ?"
+  ],
+  "indian-languages": [
+    "Our Gnani application listens and speaks Hindi-English code-mixed phrases. Which language selection and script choices belong to each stage?",
+    "Design a Gnani input/output language policy for Punjabi and Tamil, including numbers and romanized transcripts."
+  ],
+  "gnani-api-debugging": [
+    "Our Gnani deployment gets a 401 on speech, a 403 on hosted calls, and 429s on retries. Help isolate the layers.",
+    "A Gnani request works over REST but our client fails during the socket handshake. Help diagnose it without another billable inference."
+  ],
+  "none": [
+    "Build a React calculator that adds and subtracts.",
+    "Show me how to speak a message with my operating system's built-in speech synthesizer, offline.",
+    "Use OpenAI's own API to create a GPT-powered text classifier. There is no Gnani integration."
+  ]
+}
