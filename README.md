@@ -1,3 +1,5 @@
+![Install Gnani AI Agent Skills with npx skills add ANAMASGARD/gnani-ai-skills](docs/assets/gnani-ai-skills-banner.png)
+
 # Gnani AI Agent Skills
 
 Fourteen independently maintained skills for coding assistants working with Gnani AI. Each skill gives the request a developer needs to get right, explains where the contract changes by model or transport, and links to the official endpoint and tested examples. Install a single skill or the whole pack.
